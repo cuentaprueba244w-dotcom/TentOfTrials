@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+"""Multi-language build and diagnostic runner for the Tent of Trials platform.
+
+Builds each configured repository module, records pass/fail summaries, and creates
+commit-scoped encrypted diagnostic artifacts under diagnostic/ for PR validation.
+"""
 
 import argparse
 import datetime
